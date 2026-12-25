@@ -13,8 +13,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "cli": "tsx scripts/cli.ts",
-    "evaluate": "tsx scripts/evaluate.ts"
+    "cli": "tsx scripts/cli.ts"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
