@@ -1,0 +1,22 @@
+[
+  {
+    "topic": "Artificial Intelligence",
+    "content": "Artificial Intelligence is a branch of computer science that develops systems capable of performing tasks that normally require human intelligence."
+  },
+  {
+    "topic": "Machine Learning",
+    "content": "Machine Learning is a branch of AI that allows computers to learn patterns from data and make predictions without being explicitly programmed for every task."
+  },
+  {
+    "topic": "JavaScript",
+    "content": "JavaScript is a programming language used to develop interactive websites, web applications, and server-side applications."
+  },
+  {
+    "topic": "Python",
+    "content": "Python is a high-level programming language widely used in artificial intelligence, machine learning, data science, and software development."
+  },
+  {
+    "topic": "Neural Networks",
+    "content": "Neural networks are computational models inspired by the human brain. They consist of interconnected artificial neurons arranged in layers."
+  }
+]

@@ -1,0 +1,81 @@
+:root {
+  --primary: #064e3b;
+  --primary-hover: #043f30;
+  --secondary: #0f766e;
+  --gold: #d4af77;
+  --gold-soft: #f2e8d5;
+  --bg: #f8f6f0;
+  --surface: #ffffff;
+  --surface-soft: #f1f3ed;
+  --text: #1c2923;
+  --text-muted: #64746b;
+  --border: #e4e7df;
+  --on-primary: #ffffff;
+  --on-gold: #241b12;
+  --shadow-sm: 0 1px 2px rgba(6, 78, 59, 0.05);
+  --shadow-md: 0 18px 44px -26px rgba(6, 78, 59, 0.24);
+  --font-sans:
+    var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-serif:
+    var(--font-playfair), "Iowan Old Style", "Palatino Linotype", Palatino,
+    Georgia, serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow: hidden;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+svg {
+  display: block;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(6, 78, 59, 0.5);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: var(--text);
+  background: rgba(212, 175, 119, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
